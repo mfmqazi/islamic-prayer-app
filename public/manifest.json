@@ -1,0 +1,8 @@
+{
+  "name": "Islamic Prayer App",
+  "short_name": "Prayer",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0ea5a4"
+}
